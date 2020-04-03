@@ -8,7 +8,7 @@ https://www.latimes.com/projects/california-coronavirus-cases-tracking-outbreak/
 
 Add new LA data, paste into spreadsheet, add the formula to find new cities:
 
-`=FILTER(K2:K240,ISERROR(MATCH(K2:K240,B2:B240,0)))`
+`=FILTER(W2:W500,ISERROR(MATCH(W2:W500,B2:B500,0)))`
 
 Make ungeocoded rows into a hyperlink to google maps:
 
